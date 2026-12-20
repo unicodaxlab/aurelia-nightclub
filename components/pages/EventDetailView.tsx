@@ -51,7 +51,7 @@ function Hero({ event, past }: { event: ClubEvent; past: boolean }) {
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1.1, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 1.1, ease: [0.22, 1, 0.36, 1] as const }}
             className="order-2 lg:order-1 lg:col-span-7"
           >
             <div className="flex flex-wrap items-center gap-2">

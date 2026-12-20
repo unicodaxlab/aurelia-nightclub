@@ -28,7 +28,7 @@ export function LogoMark({ className, animated = false }: { className?: string; 
           ? {
               initial: { pathLength: 0, opacity: 0 },
               animate: { pathLength: 1, opacity: 1 },
-              transition: { duration: 2, ease: [0.22, 1, 0.36, 1] },
+              transition: { duration: 2, ease: [0.22, 1, 0.36, 1] as const },
             }
           : {})}
       />
@@ -70,7 +70,7 @@ export function AnimatedWordmark({ className }: { className?: string }) {
             key={i}
             initial={{ opacity: 0, y: 10, filter: "blur(6px)" }}
             animate={{ opacity: 1, y: 0, filter: "blur(0px)" }}
-            transition={{ duration: 1, delay: 0.4 + i * 0.09, ease: [0.22, 1, 0.36, 1] }}
+            transition={{ duration: 1, delay: 0.4 + i * 0.09, ease: [0.22, 1, 0.36, 1] as const }}
           >
             {l}
           </motion.span>
